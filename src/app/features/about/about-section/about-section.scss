@@ -173,87 +173,32 @@
   transform: translate3d(0.2rem, 0, 0);
 }
 
-.about-orbit {
-  position: relative;
+.about-photo {
   width: min(100%, 27rem);
-  min-height: 16rem;
-  margin-top: clamp(4rem, 8vw, 7rem);
+  margin: clamp(2.5rem, 5vw, 4rem) 0 0;
+}
+
+.about-photo__frame {
   overflow: hidden;
-  color: var(--cool-faint);
+  border: 1px solid rgb(var(--gold) / 0.24);
+  border-radius: 0.35rem;
+  background: #13232b;
+  box-shadow: 0 1.5rem 4rem -2rem rgb(var(--shadow) / 0.65);
 }
 
-.about-orbit__grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgb(var(--cool) / 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(var(--cool) / 0.045) 1px, transparent 1px);
-  background-size: 2rem 2rem;
-  mask-image: linear-gradient(90deg, rgb(var(--shadow) / 0.7), transparent 92%);
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-.about-orbit__path {
-  position: absolute;
-  top: 50%;
-  left: 46%;
-  border: 1px solid rgb(var(--slate) / 0.24);
-  border-radius: 50%;
-  transform: translate(-50%, -50%) rotate(-12deg);
-}
+.about-photo figcaption {
+  margin-top: 1rem;
+  color: rgb(var(--cool) / 0.66);
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
 
-.about-orbit__path--outer {
-  width: 88%;
-  aspect-ratio: 1.85;
-  animation: about-orbit-drift 9s ease-in-out infinite alternate;
-}
-
-.about-orbit__path--inner {
-  width: 56%;
-  aspect-ratio: 1.35;
-  border-color: rgb(var(--gold) / 0.2);
-  transform: translate(-50%, -50%) rotate(21deg);
-}
-
-.about-orbit__axis {
-  position: absolute;
-  top: 50%;
-  left: 12%;
-  width: 72%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgb(var(--cool) / 0.2), transparent);
-  transform: rotate(-12deg);
-}
-
-.about-orbit__signal {
-  position: absolute;
-  top: 30%;
-  left: 73%;
-  width: 0.45rem;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: rgb(var(--gold));
-  box-shadow:
-    0 0 0 0.35rem rgb(var(--gold) / 0.08),
-    0 0 1.8rem rgb(var(--gold) / 0.6);
-  animation: about-signal 4.5s ease-in-out infinite alternate;
-}
-
-.about-orbit__coordinate,
-.about-orbit__signature {
-  position: absolute;
-  bottom: 0.35rem;
-  font-size: 0.58rem;
-  font-weight: 680;
-  letter-spacing: 0.15em;
-}
-
-.about-orbit__coordinate {
-  left: 0;
-}
-
-.about-orbit__signature {
-  right: 0;
-  color: var(--accent-text);
 }
 
 .about--reveal-ready [data-reveal] {
@@ -267,20 +212,6 @@
 .about--reveal-ready [data-reveal].is-visible {
   opacity: 1;
   transform: none;
-}
-
-@keyframes about-orbit-drift {
-  to {
-    opacity: 0.72;
-    transform: translate(-49%, -51%) rotate(-8deg);
-  }
-}
-
-@keyframes about-signal {
-  to {
-    opacity: 0.7;
-    transform: translate3d(0.25rem, -0.12rem, 0) scale(0.86);
-  }
 }
 
 @media (max-width: 940px) {
@@ -305,9 +236,8 @@
     font-size: clamp(3rem, 11vw, 5rem);
   }
 
-  .about-orbit {
-    width: min(100%, 34rem);
-    margin-top: 3.5rem;
+  .about-photo {
+    margin-top: 2.5rem;
   }
 
   .about__portrait {
@@ -324,10 +254,6 @@
     font-size: clamp(2.75rem, 14vw, 4rem);
   }
 
-  .about-orbit {
-    min-height: 13rem;
-  }
-
   .about-principles {
     margin-top: 3.5rem;
   }
@@ -339,11 +265,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .about-orbit__path--outer,
-  .about-orbit__signal {
-    animation: none;
-  }
-
   .about--reveal-ready [data-reveal] {
     opacity: 1;
     transform: none;
