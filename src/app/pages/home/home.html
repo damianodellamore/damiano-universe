@@ -12,7 +12,12 @@
         [style.--star-delay]="star.delay + 's'"
       ></span>
     }
-    <span class="ambient-sky__meteor"></span>
+    <span
+      class="ambient-sky__meteor"
+      [class.is-active]="meteorActive()"
+      [style]="meteorStyle()"
+      (animationend)="onMeteorEnd()"
+    ></span>
   </div>
 
   <section class="hero" aria-labelledby="hero-title">
