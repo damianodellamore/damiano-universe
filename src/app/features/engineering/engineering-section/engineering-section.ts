@@ -44,6 +44,7 @@ type ProductVisual = {
 interface CatalogApp {
   id: string;
   name: string;
+  productUrl: string;
   appStoreUrl?: string;
 }
 
@@ -141,9 +142,15 @@ export class EngineeringSection implements AfterViewInit {
           {
             id: 'rebuslucca',
             name: 'ReBusLucca',
+            productUrl: 'https://www.mynameme.com/rebuslucca/',
             appStoreUrl: 'https://apps.apple.com/it/app/rebuslucca/id6832028376',
           },
-          { id: 'rebusmilano', name: 'ReBusMilano' },
+          {
+            id: 'rebusmilano',
+            name: 'ReBusMilano',
+            productUrl: 'https://www.mynameme.com/rebusmilano/',
+            appStoreUrl: 'https://apps.apple.com/it/app/rebusmilano/id6838387335',
+          },
         ],
       },
     },

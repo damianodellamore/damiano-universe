@@ -20,7 +20,7 @@ describe('EngineeringSection', () => {
     expect(component).toBeTruthy();
   });
 
-  it('links to the ReBus catalog and offers a download for the released app', () => {
+  it('links to the ReBus catalog, product pages and App Store downloads', () => {
     fixture.detectChanges();
 
     const element = fixture.nativeElement as HTMLElement;
@@ -31,11 +31,18 @@ describe('EngineeringSection', () => {
 
     expect(hubLink?.getAttribute('href')).toBe('https://www.mynameme.com/');
     expect(lucca?.textContent).toContain('ReBusLucca');
-    expect(lucca?.querySelector('a')?.getAttribute('href')).toBe(
+    expect(lucca?.querySelector('strong a')?.getAttribute('href')).toBe(
+      'https://www.mynameme.com/rebuslucca/',
+    );
+    expect(lucca?.querySelector('li > a')?.getAttribute('href')).toBe(
       'https://apps.apple.com/it/app/rebuslucca/id6832028376',
     );
     expect(milano?.textContent).toContain('ReBusMilano');
-    expect(milano?.textContent).toContain('In arrivo');
-    expect(milano?.querySelector('a')).toBeNull();
+    expect(milano?.querySelector('strong a')?.getAttribute('href')).toBe(
+      'https://www.mynameme.com/rebusmilano/',
+    );
+    expect(milano?.querySelector('li > a')?.getAttribute('href')).toBe(
+      'https://apps.apple.com/it/app/rebusmilano/id6838387335',
+    );
   });
 });

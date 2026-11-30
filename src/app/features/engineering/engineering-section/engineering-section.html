@@ -126,7 +126,11 @@
               <ul class="product-catalog" [attr.aria-label]="product.visual.label">
                 @for (app of product.visual.apps; track app.id) {
                   <li [id]="app.id">
-                    <strong>{{ app.name }}</strong>
+                    <strong>
+                      <a [href]="app.productUrl" target="_blank" rel="noopener noreferrer">
+                        {{ app.name }}
+                      </a>
+                    </strong>
                     @if (app.appStoreUrl; as appStoreUrl) {
                       <a
                         [href]="appStoreUrl"
