@@ -36,9 +36,12 @@ describe('ContactSection', () => {
     const element = fixture.nativeElement as HTMLElement;
     const links = Array.from(element.querySelectorAll<HTMLAnchorElement>('.contact-link'));
 
-    expect(links).toHaveLength(8);
+    expect(links).toHaveLength(9);
     expect(element.querySelector<HTMLAnchorElement>('[data-link="linkedin"]')?.href).toBe(
       'https://www.linkedin.com/in/damianodellamore/',
+    );
+    expect(element.querySelector<HTMLAnchorElement>('[data-link="rebusmilano"]')?.href).toBe(
+      'https://www.mynameme.com/rebusmilano/',
     );
 
     for (const link of links) {

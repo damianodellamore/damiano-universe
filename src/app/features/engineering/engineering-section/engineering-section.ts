@@ -8,6 +8,7 @@ import {
   ViewChild,
   inject,
 } from '@angular/core';
+import { rebusMilano } from '../../../shared/rebus-milano';
 import { setupScrollReveal } from '../../../shared/scroll-reveal';
 
 interface EngineeringCard {
@@ -130,26 +131,21 @@ export class EngineeringSection implements AfterViewInit {
       name: 'ReBus',
       claim: 'Le app per il trasporto pubblico locale.',
       description: [
-        'Ho creato ReBus per aiutarti a trovare fermate, orari e percorsi. Su mynameme.com puoi scegliere l’app per la tua città.',
+        'ReBusMilano è disponibile per iPhone e iPad. Puoi cercare le fermate, consultare gli orari programmati e vedere sulla mappa i percorsi degli autobus di Milano e dell’area urbana.',
       ],
       url: 'https://www.mynameme.com/',
-      actionLabel: 'Scopri le app ReBus',
+      actionLabel: 'Tutte le app ReBus',
       visual: {
         kind: 'catalog',
         logo: 'logos/rebus_catalog_icon.png',
         label: 'Le app ReBus',
         apps: [
+          rebusMilano,
           {
             id: 'rebuslucca',
             name: 'ReBusLucca',
             productUrl: 'https://www.mynameme.com/rebuslucca/',
             appStoreUrl: 'https://apps.apple.com/it/app/rebuslucca/id6832028376',
-          },
-          {
-            id: 'rebusmilano',
-            name: 'ReBusMilano',
-            productUrl: 'https://www.mynameme.com/rebusmilano/',
-            appStoreUrl: 'https://apps.apple.com/it/app/rebusmilano/id6838387335',
           },
         ],
       },

@@ -57,6 +57,21 @@
         </a>
         <a class="hero__action hero__action--secondary" href="#experience"> Il mio percorso </a>
       </nav>
+
+      <p class="hero__release">
+        <img [src]="rebusMilano.icon" alt="" width="32" height="32" />
+        <a [href]="rebusMilano.productUrl" target="_blank" rel="noopener noreferrer">
+          {{ rebusMilano.name }}
+        </a>
+        <a
+          [href]="rebusMilano.appStoreUrl"
+          [attr.aria-label]="rebusMilano.name + ', ora su App Store'"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ora su App Store <span aria-hidden="true">↗</span>
+        </a>
+      </p>
     </div>
 
     <div class="hero__universe" aria-label="Tecnologie del portfolio di Damiano Dell'Amore">

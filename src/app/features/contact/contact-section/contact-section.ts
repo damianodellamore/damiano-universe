@@ -8,6 +8,7 @@ import {
   ViewChild,
   inject,
 } from '@angular/core';
+import { rebusMilano } from '../../../shared/rebus-milano';
 import { setupScrollReveal } from '../../../shared/scroll-reveal';
 
 interface ExternalLink {
@@ -100,6 +101,14 @@ export class ContactSection implements AfterViewInit {
       url: 'https://www.mynameme.com/',
       icon: 'logos/rebus_catalog_icon.png',
       username: 'mynameme.com',
+      category: 'Product',
+    },
+    {
+      id: rebusMilano.id,
+      label: rebusMilano.name,
+      url: rebusMilano.productUrl,
+      icon: rebusMilano.icon,
+      username: 'mynameme.com/rebusmilano',
       category: 'Product',
     },
   ];

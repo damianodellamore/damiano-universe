@@ -7,6 +7,7 @@ import { MusicSection } from '../../features/music/music-section/music-section';
 import { ProjectsSection } from '../../features/projects/projects-section/projects-section';
 import { SolarSystem } from '../../features/universe/solar-system/solar-system';
 import { Footer } from '../../layout/footer/footer';
+import { rebusMilano } from '../../shared/rebus-milano';
 
 @Component({
   selector: 'app-home',
@@ -24,6 +25,7 @@ import { Footer } from '../../layout/footer/footer';
   styleUrl: './home.scss',
 })
 export class Home {
+  protected readonly rebusMilano = rebusMilano;
   protected readonly profilePhoto = 'logos/damianodellamore.JPG';
   protected readonly ambientStars = Array.from({ length: 18 }, (_, index) => ({
     x: 4 + ((index * 47 + 11) % 92),

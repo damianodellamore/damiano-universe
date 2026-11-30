@@ -271,6 +271,33 @@
   outline-offset: 0.25rem;
 }
 
+.hero__release {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 1rem 0 0;
+  gap: 0 0.65rem;
+  font-size: 0.88rem;
+}
+
+.hero__release img {
+  border-radius: 22%;
+}
+
+.hero__release a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  gap: 0.25rem;
+  color: var(--cool-strong);
+  text-underline-offset: 0.22em;
+}
+
+.hero__release a:first-of-type {
+  color: var(--text-strong);
+  font-weight: 750;
+}
+
 .hero__universe {
   display: grid;
   place-items: center;
@@ -361,7 +388,8 @@
     margin-inline: auto;
   }
 
-  .hero__actions {
+  .hero__actions,
+  .hero__release {
     justify-content: center;
   }
 
