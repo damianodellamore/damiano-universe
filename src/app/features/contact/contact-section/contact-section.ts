@@ -111,6 +111,22 @@ export class ContactSection implements AfterViewInit {
       username: 'mynameme.com/rebusmilano',
       category: 'Product',
     },
+    {
+      id: 'rebuslucca',
+      label: 'ReBusLucca',
+      url: 'https://www.mynameme.com/rebuslucca/',
+      icon: 'logos/rebuslucca_app_icon.png',
+      username: 'mynameme.com/rebuslucca',
+      category: 'Product',
+    },
+    {
+      id: 'realdrop',
+      label: 'RealDrop - La Valle dei Capolavori',
+      url: 'https://www.dellamores.com/',
+      icon: 'logos/realdrop.png',
+      username: 'dellamores.com',
+      category: 'Game',
+    },
   ];
 
   ngAfterViewInit(): void {

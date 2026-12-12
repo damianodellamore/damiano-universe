@@ -36,12 +36,19 @@ describe('ContactSection', () => {
     const element = fixture.nativeElement as HTMLElement;
     const links = Array.from(element.querySelectorAll<HTMLAnchorElement>('.contact-link'));
 
-    expect(links).toHaveLength(9);
+    expect(links).toHaveLength(11);
     expect(element.querySelector<HTMLAnchorElement>('[data-link="linkedin"]')?.href).toBe(
       'https://www.linkedin.com/in/damianodellamore/',
     );
     expect(element.querySelector<HTMLAnchorElement>('[data-link="rebusmilano"]')?.href).toBe(
       'https://www.mynameme.com/rebusmilano/',
+    );
+
+    expect(element.querySelector<HTMLAnchorElement>('[data-link="rebuslucca"]')?.href).toBe(
+      'https://www.mynameme.com/rebuslucca/',
+    );
+    expect(element.querySelector<HTMLAnchorElement>('[data-link="realdrop"]')?.href).toBe(
+      'https://www.dellamores.com/',
     );
 
     for (const link of links) {
