@@ -26,8 +26,11 @@ describe('ProjectsSection', () => {
     const element = fixture.nativeElement as HTMLElement;
     const projects = element.querySelectorAll('.project-entry');
 
-    expect(projects).toHaveLength(1);
-    expect(element.querySelector('h3')?.textContent).toBe("Damiano Dell'Amore Universe");
+    expect(projects).toHaveLength(2);
+    expect(projects[0].querySelector('h3')?.textContent).toBe('REALDROP');
+    expect(projects[0].textContent).toContain('In uscita');
+    expect(projects[0].querySelector('a')?.href).toBe('https://www.dellamores.com/');
+    expect(projects[1].querySelector('h3')?.textContent).toBe("Damiano Dell'Amore Universe");
     expect(element.textContent).toContain('Angular / Creative Frontend');
     expect(element.textContent).toContain('2026 · In development');
     expect(element.textContent).not.toContain('Pexels Explorer');

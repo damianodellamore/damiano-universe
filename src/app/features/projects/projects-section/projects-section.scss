@@ -192,6 +192,7 @@
 
 .project-entry__status {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   padding-top: 1rem;
@@ -203,6 +204,14 @@
   font-weight: 720;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+}
+
+.project-entry__status a {
+  color: var(--cool-strong);
+  font-size: 0.94rem;
+  letter-spacing: normal;
+  text-transform: none;
+  text-underline-offset: 0.25em;
 }
 
 .project-entry__status strong {

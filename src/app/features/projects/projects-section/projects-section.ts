@@ -16,7 +16,7 @@ interface Project {
   category: string;
   description: string;
   technologies: string[];
-  year: number;
+  year?: number;
   status: string;
   repositoryUrl?: string;
   liveUrl?: string;
@@ -43,6 +43,21 @@ export class ProjectsSection implements AfterViewInit {
   private readonly ngZone = inject(NgZone);
 
   protected readonly projects: Project[] = [
+    {
+      id: 'realdrop',
+      title: 'REALDROP',
+      category: 'Gioco 3D per browser',
+      description:
+        'La valle dei capolavori è un museo a cielo aperto. Nel mio nuovo gioco esplori un’isola innevata in terza persona. Segui i sentieri fino alle tele di Van Gogh e Rembrandt, ascolta le loro storie e usa la lente per scoprire i dettagli delle pennellate.',
+      technologies: ['React', 'Three.js', 'TypeScript'],
+      status: 'In uscita',
+      liveUrl: 'https://www.dellamores.com/',
+      image: {
+        src: 'realdrop.webp',
+        alt: 'La valle innevata di REALDROP vista dal gioco',
+      },
+      featured: true,
+    },
     {
       id: 'damiano-universe',
       title: "Damiano Dell'Amore Universe",
